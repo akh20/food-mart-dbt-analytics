@@ -1,0 +1,9 @@
+﻿product_id,product_name,category,sub_category,unit_cost,retail_price,is_perishable
+501,Organic Alphonso Mangoes (1kg),Produce,Fruits,180.00,299.00,true
+502,Farm Fresh Whole Milk (1L),Dairy,Milk,48.00,68.00,true
+503,Sourdough Multigrain Loaf,Bakery,Bread,65.00,120.00,true
+504,Cold Pressed Olive Oil (500ml),Pantry,Oils,320.00,549.00,false
+505,Greek Yogurt Cup (400g),Dairy,Yogurt,55.00,95.00,true
+506,Roasted Arabica Coffee Beans (250g),Beverages,Coffee,210.00,380.00,false
+507,Hass Avocados (Pack of 2),Produce,Fruits,140.00,240.00,true
+508,Basmati Aged Rice (5kg),Pantry,Grains,410.00,650.00,false

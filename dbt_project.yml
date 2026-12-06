@@ -1,0 +1,35 @@
+﻿name: 'food_mart_analytics'
+version: '1.0.0'
+config-version: 2
+
+profile: 'food_mart_analytics'
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  food_mart_analytics:
+    raw_products:
+      +column_types:
+        unit_cost: float64
+        retail_price: float64
+    raw_orders:
+      +column_types:
+        discount_amount: float64
+
+models:
+  food_mart_analytics:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: ephemeral
+    marts:
+      +materialized: table

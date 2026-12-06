@@ -1,0 +1,7 @@
+﻿customer_id,first_name,last_name,email,loyalty_tier,signup_date
+101,Aarav,Sharma,aarav.s@example.com,Gold,2025-01-15
+102,Priya,Patel,priya.p@example.com,Platinum,2024-11-02
+103,Rohan,Verma,rohan.v@example.com,Silver,2025-03-10
+104,Ananya,Nair,ananya.n@example.com,Gold,2025-02-18
+105,Vikram,Singh,vikram.s@example.com,Bronze,2025-05-01
+106,Neha,Gupta,neha.g@example.com,Silver,2025-04-12

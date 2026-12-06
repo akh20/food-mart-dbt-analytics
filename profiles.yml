@@ -1,0 +1,11 @@
+food_mart_analytics:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      project: food-mart-dbt-analytics
+      dataset: food_mart_dev
+      threads: 4
+      keyfile: "{{ env_var('GCP_KEYFILE_PATH') }}"
+      location: US
